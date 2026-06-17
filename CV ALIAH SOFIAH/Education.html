@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nur Aliah Sofiah | Education</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+    <a href="index.html" class="nav-logo">aaliahsofiah<span>.</span></a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Biodata.html">Biodata</a></li>
+        <li><a href="Education.html" class="active">Education</a></li>
+        <li><a href="Experience.html">Experience</a></li>
+        <li><a href="Gallery.html">Gallery</a></li>
+        <li><a href="Family.html">Family</a></li>
+    </ul>
+</nav>
+
+<!-- EDUCATION HERO -->
+<div class="edu-hero reveal">
+    <div class="edu-hero-content">
+        <div class="hero-eyebrow">Academic Journey</div>
+        <h1>Education &amp; <span style="color:var(--gold);">Growth</span></h1>
+    </div>
+</div>
+
+<!-- TIMELINE SECTION -->
+<div class="timeline-section">
+    <div class="timeline-grid">
+        <!-- SPM Card -->
+        <div class="edu-card reveal">
+            <div class="edu-year">2018–2022</div>
+            <div class="edu-content">
+                <div class="edu-degree">SPM (Sijil Pelajaran Malaysia)</div>
+                <div class="edu-institution">SMK Seksyen 7, Shah Alam</div>
+                <div class="edu-details">
+                    <span class="detail-chip">📖 Business Stream</span>
+                    <span class="detail-chip">🏅 Active in co-curriculum</span>
+                </div>
+                <div class="edu-desc">Graduated with strong foundations in Mathematics, Sciences, and Humanities. Developed critical thinking and collaborative skills that fuel my university success.</div>
+            </div>
+        </div>
+
+        <!-- Diploma Card -->
+        <div class="edu-card reveal">
+            <div class="edu-year">2024–2026</div>
+            <div class="edu-content">
+                <div class="edu-degree">Diploma in Information Management</div>
+                <div class="edu-institution">Universiti Teknologi Mara (UITM) - Segamat, Johor</div>
+                <div class="edu-details">
+                    <span class="detail-chip">⚡ Core: Records Management &amp; Database</span>
+                    <span class="detail-chip">📚 Information Governance and Office Systems</span>
+                </div>
+                <div class="edu-desc">Immersed in the principles of information governance, digital preservation, and office systems. Achieved consistent academic excellence while engaging in leadership and extracurricular activities.</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CORE MODULES SECTION -->
+<div class="modules-section reveal">
+    <div class="section-eyebrow">Core Modules</div>
+    <h2 class="section-title">Specialized Knowledge</h2>
+    <div class="modules-grid">
+        <span class="module-tag">📂 Records Management</span>
+        <span class="module-tag">🗄️ Database Administration</span>
+        <span class="module-tag">🌐 Web Technology (HTML/CSS)</span>
+        <span class="module-tag">📊 Information Systems</span>
+        <span class="module-tag">📑 Office Management</span>
+        <span class="module-tag">🔍 Information Retrieval</span>
+    </div>
+</div>
+
+<!-- ===== NEW: THUMBNAIL GALLERY ===== -->
+<section class="modules-section reveal" style="padding-top: 1rem;">
+    <div class="section-eyebrow">My Reason to keep going</div>
+    <h2 class="section-title">My Inspiration</h2>
+    <p style="text-align: center; color: var(--soft); margin-bottom: 1.5rem;">Click on images to view full size</p>
+    
+    <div class="thumbnail-grid">
+        <a href="PICTURE/abah2.jpg" target="_self" class="thumbnail-item">
+            <img src="PICTURE/abah2.jpg" alt="Family thumbnail">
+            <span class="thumb-label">Father</span>
+        </a>
+        <a href="PICTURE/ibuabah.jpg" target="_self" class="thumbnail-item">
+            <img src="PICTURE/ibuabah.jpg" alt="Family thumbnail">
+            <span class="thumb-label">My Strength</span>
+        </a>
+        <a href="PICTURE/mummy2.jpg" target="_self" class="thumbnail-item">
+            <img src="PICTURE/mummy2.jpg" alt="Family thumbnail">
+            <span class="thumb-label">Mother</span>
+        </a>
+        <a href="PICTURE/ibuabah2.jpg" target="_self" class="thumbnail-item">
+            <img src="PICTURE/ibuabah2.jpg" alt="Family thumbnail">
+            <span class="thumb-label">My Happiness</span>
+        </a>
+    </div>
+</section>
+
+<!-- ===== NEW: ANCHOR LINK (BACK TO TOP) ===== -->
+<a href="#" class="back-to-top">⬆ Back to Top</a>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-copy">
+     © 2026 | Nur Aliah Sofiah Binti Ahmad Ghazali | <span id="clock"></span>
+    </div>
+    <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Biodata.html">Biodata</a></li>
+        <li><a href="Education.html">Education</a></li>
+        <li><a href="Experience.html">Experience</a></li>
+        <li><a href="Gallery.html">Gallery</a></li>
+        <li><a href="Family.html">Family</a></li>
+    </ul>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+    // Digital Clock
+    function updateClock() {
+        const now = new Date();
+        const options = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };
+        document.getElementById('clock').textContent = now.toLocaleTimeString('en-MY', options);
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    // ===== NAVBAR SCROLL =====
+    var navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', function() {
+        if (window.scrollY > 40) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    // ===== REVEAL ON SCROLL =====
+    var reveals = document.querySelectorAll('.reveal');
+    var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1 });
+
+    reveals.forEach(function(el) {
+        observer.observe(el);
+    });
+
+    // ===== WELCOME NOTIFICATION =====
+    setTimeout(function() {
+        console.log('[NAS Portfolio] Welcome to Education Page — IMD318');
+    }, 1500);
+</script>
+
+</body>
+</html>
