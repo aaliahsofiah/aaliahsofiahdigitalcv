@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Nur Aliah Sofiah | Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+    <a href="index.html" class="nav-logo">aaliahsofiah<span>.</span></a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Biodata.html">Biodata</a></li>
+        <li><a href="Education.html">Education</a></li>
+        <li><a href="Experience.html">Experience</a></li>
+        <li><a href="Gallery.html" class="active">Gallery</a></li>
+        <li><a href="Family.html">Family</a></li>
+    </ul>
+</nav>
+
+<!-- GALLERY HEADER -->
+<div class="gallery-hero reveal">
+    <div class="gallery-eyebrow">My Memories</div>
+    <h1 class="gallery-title">Treasures in Every Frame</h1>
+    <p class="gallery-sub">A curated collection of beautiful moments.</p>
+</div>
+
+<!-- SLIDESHOW SECTION -->
+<div class="slideshow-section reveal">
+    <div class="slideshow-container">
+        <div class="slideshow" id="mainSlideshow">
+            <div class="slide active">
+                <img src="PICTURE/cousin.jpg" alt="Nur Aliah successfully hosting a birthday gathering at her home with cousins">
+                <div class="slide-caption">Successfully hosted a birthday gathering at my home, ensuring a seamless and enjoyable experience.</div>
+            </div>
+            <div class="slide">
+                <img src="PICTURE/brainybunch.jpg" alt="Nur Aliah attending and supporting her nephew at Brainy Bunch Sport Day event">
+                <div class="slide-caption">Attended and supported my nephew at the Brainy Bunch Sport Day.</div>
+            </div>
+            <div class="slide">
+                <img src="PICTURE/hiking.jpg" alt="Nur Aliah on a hiking expedition at Bukit Desa Damai, Bentong with cousins">
+                <div class="slide-caption">Joined a hiking expedition at Bukit Desa Damai, Bentong with cousins.</div>
+            </div>
+            <div class="slide">
+                <img src="PICTURE/kayak.jpg" alt="Nur Aliah participating in a kayaking activity with high school friends">
+                <div class="slide-caption">Participated in a kayaking activity with high school friends.</div>
+            </div>
+            <div class="slide">
+                <img src="PICTURE/bernadyaconcert.jpg" alt="Nur Aliah experiencing a live performance by Bernadya, a well-known Indonesian artist">
+                <div class="slide-caption">Experienced a live performance by Bernadya, a well-known Indonesian artist.</div>
+            </div>
+        </div>
+        <button class="slide-btn prev" onclick="changeSlide(-1)" aria-label="Previous slide">❮</button>
+        <button class="slide-btn next" onclick="changeSlide(1)" aria-label="Next slide">❯</button>
+        <div class="dots" id="dotsContainer"></div>
+    </div>
+</div>
+
+<!-- FLIP BOOK SECTION -->
+<div class="flipbook-section reveal">
+    <div class="section-header">
+        <div class="subtitle">✦ My Travel Memory ✦</div>
+        <h2>Bromo, Indonesia</h2>
+    </div>
+
+    <div class="book-container">
+        <div class="book" id="book">
+            <!-- SPREAD 1 -->
+            <div class="page page-left" id="page1">
+                <div class="page-content">
+                    <div class="page-img">
+                        <video autoplay muted loop playsinline disablePictureInPicture aria-label="Sunset view from Mount Bromo, Indonesia">
+                            <source src="PICTURE/bromo1.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="page-title">Sunset at Surabaya</div>
+                    <div class="page-desc">"An unforgettable sunrise experience at Mount Bromo, where I witnessed the breathtaking beauty of Indonesia's volcanic landscape. This trip taught me resilience, appreciation for nature."</div>
+                </div>
+            </div>
+            <div class="page page-right" id="page2">
+                <div class="page-content">
+                    <div class="page-img">
+                        <video autoplay muted loop playsinline disablePictureInPicture aria-label="Jeep journey up Mount Bromo through rocky terrain">
+                            <source src="PICTURE/bromo4.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="page-title">Jeep at Malang</div>
+                    <div class="page-desc">"Embarked on a thrilling jeep journey up the mountain, navigating steep and rocky paths to witness the breathtaking sunrise. This experience taught me resilience, adaptability, and the importance of trust in the driver's expertise."</div>
+                </div>
+            </div>
+            <div class="book-spine"></div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== NEW: CUSTOM MARKER LISTS ===== -->
+<section class="reveal" style="padding: 4rem 2rem; max-width: 800px; margin: 0 auto;">
+    <div class="section-eyebrow" style="justify-content: center; margin: 0 auto; display: flex; width: fit-content;">My Favorites</div>
+    <h2 class="section-title" style="text-align: center;">Things I Love</h2>
+    
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 1.5rem;">
+        <div>
+            <h4 style="font-family: var(--font-display); color: var(--gold); margin-bottom: 0.5rem;">🎵 My Playlist</h4>
+            <ul class="custom-marker">
+                <li>Bernadya - Satu Bulan</li>
+                <li>Bernadya - Apa Mungkin</li>
+                <li>Bernadya - Masa Sepi</li>
+                <li>Bernadya - Terlintas</li>
+            </ul>
+        </div>
+        <div>
+            <h4 style="font-family: var(--font-display); color: var(--gold); margin-bottom: 0.5rem;">📸 My Hobbies</h4>
+            <ul>
+                <li>Hiking - Exploring nature trails</li>
+                <li>Photography - Capturing moments</li>
+                <li>Traveling - Discovering new places</li>
+                <li>Music - Listening to Indie Song</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ===== NEW: ANCHOR LINK (BACK TO TOP) ===== -->
+<a href="#" class="back-to-top">⬆ Back to Top</a>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-copy">
+     © 2026 | Nur Aliah Sofiah Binti Ahmad Ghazali | <span id="clock"></span>
+    </div>
+    <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Biodata.html">Biodata</a></li>
+        <li><a href="Education.html">Education</a></li>
+        <li><a href="Experience.html">Experience</a></li>
+        <li><a href="Gallery.html">Gallery</a></li>
+        <li><a href="Family.html">Family</a></li>
+    </ul>
+</footer>
+
+<script>
+    // Digital Clock
+    function updateClock() {
+        const now = new Date();
+        const options = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };
+        document.getElementById('clock').textContent = now.toLocaleTimeString('en-MY', options);
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    // ===== LOADER =====
+    window.addEventListener('load', function() {
+        setTimeout(function() { 
+            var loader = document.getElementById('loader');
+            if(loader) loader.classList.add('hidden'); 
+        }, 500);
+        enableFlipbookAutoplay();
+    });
+
+    // ===== FLIPBOOK VIDEO AUTOPLAY =====
+    function enableFlipbookAutoplay() {
+        var flipbookVideos = document.querySelectorAll('.flipbook-section video');
+        flipbookVideos.forEach(function(video) {
+            video.muted = true;
+            video.setAttribute('autoplay', 'autoplay');
+            video.setAttribute('playsinline', '');
+            video.setAttribute('loop', 'loop');
+            video.play().catch(function(e) {
+                console.log("Flipbook autoplay (muted) started:", e);
+            });
+        });
+    }
+
+    // ===== NAVBAR SCROLL =====
+    var navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', function() {
+        if(navbar) {
+            if (window.scrollY > 40) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        }
+    });
+
+    // ===== SLIDESHOW =====
+    var slideIndex = 0;
+    var slides = document.querySelectorAll('.slide');
+    var dotsContainer = document.getElementById('dotsContainer');
+    
+    if(slides.length && dotsContainer) {
+        slides.forEach(function(_, i) {
+            var dot = document.createElement('span');
+            dot.classList.add('dot');
+            dot.addEventListener('click', function() {
+                goToSlide(i);
+            });
+            dotsContainer.appendChild(dot);
+        });
+    }
+    var dots = document.querySelectorAll('.dot');
+    
+    function showSlide(n) {
+        if(!slides.length) return;
+        slides.forEach(function(slide) {
+            slide.classList.remove('active');
+        });
+        if(dots.length) {
+            dots.forEach(function(dot) {
+                dot.classList.remove('active');
+            });
+        }
+        slideIndex = (n + slides.length) % slides.length;
+        slides[slideIndex].classList.add('active');
+        if(dots.length) dots[slideIndex].classList.add('active');
+    }
+    
+    window.changeSlide = function(direction) {
+        showSlide(slideIndex + direction);
+    };
+    
+    window.goToSlide = function(n) {
+        showSlide(n);
+    };
+    
+    if(slides.length) showSlide(0);
+    
+    // Auto slideshow
+    setInterval(function() {
+        if(typeof changeSlide === 'function') changeSlide(1);
+    }, 5000);
+    
+    // ===== FLIP BOOK =====
+    var currentPage = 1;
+    var totalPages = 1;
+    var pagePairs = [
+        { left: 'page1', right: 'page2' }
+    ];
+    
+    function activateFlipbookVideosInSpread() {
+        var spread = pagePairs[currentPage-1];
+        var leftId = spread ? spread.left : null;
+        var rightId = spread ? spread.right : null;
+        var allPageIds = [leftId, rightId].filter(function(id) { return id; });
+        allPageIds.forEach(function(pageId) {
+            var pageDiv = document.getElementById(pageId);
+            if(pageDiv) {
+                var videos = pageDiv.querySelectorAll('video');
+                videos.forEach(function(vid) {
+                    vid.muted = true;
+                    vid.setAttribute('autoplay', 'autoplay');
+                    vid.setAttribute('playsinline', '');
+                    vid.loop = true;
+                    vid.play().catch(function(e) {
+                        console.log("flipbook video autoplay muted", e);
+                    });
+                });
+            }
+        });
+    }
+    
+    function pauseAllFlipbookVideos() {
+        for(var i = 1; i <= 6; i++) {
+            var pg = document.getElementById('page' + i);
+            if(pg) {
+                var vids = pg.querySelectorAll('video');
+                vids.forEach(function(v) {
+                    v.pause();
+                });
+            }
+        }
+    }
+    
+    function updateBook() {
+        for (var i = 1; i <= 6; i++) {
+            var page = document.getElementById('page' + i);
+            if (page) page.style.display = 'none';
+        }
+        var currentSpread = pagePairs[currentPage - 1];
+        if (currentSpread) {
+            if (currentSpread.left) {
+                var leftPage = document.getElementById(currentSpread.left);
+                if (leftPage) leftPage.style.display = 'block';
+            }
+            if (currentSpread.right) {
+                var rightPage = document.getElementById(currentSpread.right);
+                if (rightPage) rightPage.style.display = 'block';
+            }
+        }
+        var book = document.getElementById('book');
+        if (book) {
+            book.style.transform = 'scale(1.01)';
+            setTimeout(function() {
+                if(book) book.style.transform = '';
+            }, 200);
+        }
+        pauseAllFlipbookVideos();
+        activateFlipbookVideosInSpread();
+    }
+    
+    updateBook();
+    
+    // ===== REVEAL ANIMATIONS =====
+    var reveals = document.querySelectorAll('.reveal');
+    var revealObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1 });
+    reveals.forEach(function(el) {
+        revealObserver.observe(el);
+    });
+    setTimeout(function() {
+        reveals.forEach(function(el) {
+            if (el.getBoundingClientRect().top < window.innerHeight) {
+                el.classList.add('visible');
+            }
+        });
+    }, 200);
+    
+    // ===== FLIPBOOK CLICK AUTOPLAY FALLBACK =====
+    document.querySelector('.flipbook-section')?.addEventListener('click', function(e) {
+        var flipVids = document.querySelectorAll('.flipbook-section video');
+        flipVids.forEach(function(vid) {
+            if(vid.paused) vid.play().catch(function(e) {});
+        });
+    }, { passive: true });
+</script>
+</body>
+</html>
